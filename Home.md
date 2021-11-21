@@ -10,3 +10,6 @@ This application, `halcyon`, is to help with the mental health of the employees,
 - [Nature Sounds](https://github.com/ssw555tm012021Fall/halcyon/wiki/Nature-Sounds)
 - [Personality Detection](https://github.com/ssw555tm012021Fall/halcyon/wiki/Personality-Detection)
 - [Reminders](https://github.com/ssw555tm012021Fall/halcyon/wiki/Reminders)
+
+#### Made By
+Team 7️⃣
