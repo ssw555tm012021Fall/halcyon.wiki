@@ -1,1 +1,1 @@
-### Made By Team 7️⃣
+### Made by Team 7️⃣
