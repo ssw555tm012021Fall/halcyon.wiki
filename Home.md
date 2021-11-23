@@ -23,8 +23,12 @@ You can copy and paste the content of that file in [Editor Swagger](https://edit
 
 ## Credentials
 For testing the application you can go to [Halcyon](https://halcyon.vercel.app/) website.
-Username: `test@gmail.com`
-Password: `password`
+
+
+| Credential | Value |
+|:--|:--|
+| Username | `test@gmail.com` |
+| Password | `password` | 
 
 ## Feature List
 - [Achievements](https://github.com/ssw555tm012021Fall/halcyon/wiki/Achievements)
