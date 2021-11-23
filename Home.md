@@ -45,3 +45,5 @@ For testing the application you can go to [Halcyon](https://halcyon.vercel.app/)
 - [ ] Marketing Page
 - [ ] Activities suggestions based by personality type
 - [ ] Navigation layout for tablets and desktop
+- [ ] Passwordless Authentication 
+- [ ] QR Code generator for Meditation rooms
