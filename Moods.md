@@ -130,6 +130,8 @@ Protection against injury, but it may be extended to inflicting injury and so se
 ### 9. Eliminative
 Function of disposing of urine and feces. It is found only among terrestrial animals and may acquire a variety of secondary signaling functions.
 
+### Insights
+
 We can use the following rules a guidelines to provide a better environment for employees, we already seeing example of this in Silicon Valley were they provide food in the working space (ingestive).
 
 Comfortable furniture and relaxing rooms (shelter seeking), open space and learning opportunity like paid courses or free-time to work on a particular project from the employee choosing (Investigatory).
