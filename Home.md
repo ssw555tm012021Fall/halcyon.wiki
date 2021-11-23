@@ -19,7 +19,12 @@ In the backend, we are using [python](https://www.python.org/) and [Django](http
 ### Integration
 To avoid friction during development and integration we created a [OpenApi](https://swagger.io/specification/) specification, which you can find in the following [file](https://github.com/ssw555tm012021Fall/halcyon/blob/main/OpenApi.yml), which describes a contract that the backend must adhere, is a list of endpoints and data structures that the back-end is going to return in any particular condition with their possible responses and errors.
 
-You can copy and paste the content of that file in [Editor Swagger](https://editor.swagger.io/) and you will be able to run the API, this also creates the groundwork for future development that enables developers to create new client applications, like native iOS and Android apps, to include into the company portfolio of offerings
+You can copy and paste the content of that file in [Editor Swagger](https://editor.swagger.io/) and you will be able to run the API, this also creates the groundwork for future development that enables developers to create new client applications, like native iOS and Android apps, to include into the company portfolio of offerings.
+
+## Credentials
+For testing the application you can go to [Halcyon](https://halcyon.vercel.app/) website.
+Username: `test@gmail.com`
+Password: `password`
 
 ## Feature List
 - [Achievements](https://github.com/ssw555tm012021Fall/halcyon/wiki/Achievements)
@@ -31,3 +36,8 @@ You can copy and paste the content of that file in [Editor Swagger](https://edit
 - [Nature Sounds](https://github.com/ssw555tm012021Fall/halcyon/wiki/Nature-Sounds)
 - [Personality Detection](https://github.com/ssw555tm012021Fall/halcyon/wiki/Personality-Detection)
 - [Reminders](https://github.com/ssw555tm012021Fall/halcyon/wiki/Reminders)
+
+## Pending 
+- [ ] Marketing Page
+- [ ] Activities suggestions based by personality type
+- [ ] Navigation layout for tablets and desktop
