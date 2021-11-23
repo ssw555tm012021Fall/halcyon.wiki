@@ -3,6 +3,8 @@ The application has a button that suggest activities to change a "negative" mood
 
 All of the following points are done using the book [Theory of emotions](https://www.amazon.com/Theories-Emotion-1-Robert-Plutchik/dp/1483244814) by `Robert Plutchik` and `Henry Kellerman`, as reference.
 
+_For safety measure, we provide a form to assess if the user is depressed or not, if the form detect that the user is depressed it will always suggest "See a therapist" as the activity_
+
 
 ## Emotion Responses
 Protection Responses:
