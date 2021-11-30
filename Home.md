@@ -33,13 +33,13 @@ For testing the application you can go to [Halcyon](https://halcyon.vercel.app/)
 ## Feature List
 - [Achievements](https://github.com/ssw555tm012021Fall/halcyon/wiki/Achievements)
 - [Moods](https://github.com/ssw555tm012021Fall/halcyon/wiki/Moods)
-- [Goals](https://github.com/ssw555tm012021Fall/halcyon/wiki/Goals)
-- [Meditation](https://github.com/ssw555tm012021Fall/halcyon/wiki/Meditation)
 - [Meditation Rooms](https://github.com/ssw555tm012021Fall/halcyon/wiki/Meditation-Rooms)
-- [MFA](https://github.com/ssw555tm012021Fall/halcyon/wiki/MFA)
 - [Nature Sounds](https://github.com/ssw555tm012021Fall/halcyon/wiki/Nature-Sounds)
+- [Meditation](https://github.com/ssw555tm012021Fall/halcyon/wiki/Meditation)
 - [Personality Detection](https://github.com/ssw555tm012021Fall/halcyon/wiki/Personality-Detection)
+- [MFA](https://github.com/ssw555tm012021Fall/halcyon/wiki/MFA)
 - [Reminders](https://github.com/ssw555tm012021Fall/halcyon/wiki/Reminders)
+- [Goals](https://github.com/ssw555tm012021Fall/halcyon/wiki/Goals)
 
 ## Pending 
 - [ ] Marketing Page
