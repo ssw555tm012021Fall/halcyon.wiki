@@ -2,7 +2,7 @@
 This application, `halcyon`, is to help with the mental health of the employees, it's provided as a `pwa` which enables the user to use it either as a website or a standalone application.
 
 ## Technical Description
-This application is build in two parts:
+This application is built in two parts:
 - Front-End
 - Back-End
 
@@ -37,9 +37,9 @@ For testing the application you can go to [Halcyon](https://halcyon.vercel.app/)
 - [Nature Sounds](https://github.com/ssw555tm012021Fall/halcyon/wiki/Nature-Sounds)
 - [Meditation](https://github.com/ssw555tm012021Fall/halcyon/wiki/Meditation)
 - [Personality Detection](https://github.com/ssw555tm012021Fall/halcyon/wiki/Personality-Detection)
-- [MFA](https://github.com/ssw555tm012021Fall/halcyon/wiki/MFA)
 - [Reminders](https://github.com/ssw555tm012021Fall/halcyon/wiki/Reminders)
 - [Goals](https://github.com/ssw555tm012021Fall/halcyon/wiki/Goals)
+- **Bonus**: [MFA](https://github.com/ssw555tm012021Fall/halcyon/wiki/MFA)
 
 ## Pending 
 - [ ] Marketing Page
