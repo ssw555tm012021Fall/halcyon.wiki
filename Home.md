@@ -47,3 +47,4 @@ For testing the application you can go to [Halcyon](https://halcyon.vercel.app/)
 - [ ] Navigation layout for tablets and desktop
 - [ ] Passwordless Authentication 
 - [ ] QR Code generator for Meditation rooms
+- [ ] iCal Integration
